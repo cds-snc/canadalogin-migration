@@ -1,6 +1,6 @@
 {
 	"name": "gcsignin-devcontainer",
-	"image": "mcr.microsoft.com/devcontainers/go:bullseye@sha256:705e1b5db9fc460295d1d82f660174d061cfdd3c648080e999d0c4531e8fca46",
+	"image": "mcr.microsoft.com/devcontainers/python:3.14-bookworm@sha256:0fdcf958b64fd9ffe19972b4afb1337d1c57596442fb2424130bae8e093b9fcc",
 	"containerEnv": {
 		"SHELL": "/bin/zsh"
 	},

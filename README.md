@@ -17,6 +17,11 @@ git clone https://github.com/cds-snc/canadalogin-migration.git
 ```
 
 ### Running the Application Locally
+For container-based development, open the repository in VS Code and select
+**Dev Containers: Reopen in Container**. The devcontainer uses the same pinned
+Python Bookworm image as the [user self-service webapp](https://github.com/cds-snc/canadalogin-user-selfservice-webapp/blob/main/.devcontainer/devcontainer.json)
+and installs backend development and frontend dependencies automatically.
+
 #### 1. Run the backend
 - See the [backend README](backend/README.md)
 #### 2. Run frontend
