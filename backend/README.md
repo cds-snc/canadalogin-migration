@@ -333,6 +333,10 @@ Its dependencies are pinned in `backend/requirements-semgrep.txt` so scanner and
 application OpenTelemetry requirements do not conflict. To install the scanner
 without running it, use `make install-semgrep`.
 
+CI runs the pinned Semgrep scanner on Python 3.14 separately from the application's
+Python runtime. For local scanning, set `SEMGREP_PYTHON` to a Python 3.14 executable
+when running `make check-local-state`.
+
 To run the unit tests, follow these steps:
 
 1. Install the development dependencies (run this from root of the repo):
