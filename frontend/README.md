@@ -1,6 +1,6 @@
-# GC Sign in - User self-service Frontend Application
+# CanadaLogin - Migration Frontend Application
 
-This is the frontend application built with React and GC Design System for the Government of Canada GC Sign in user self-service application.
+This is the React and GC Design System frontend for the CanadaLogin migration application. It guides users through linking their existing sign-in method for a participating Government of Canada service to their CanadaLogin account, or skipping linking and returning to the service. The migration flow includes English and French pages, legacy language synchronization, confirmation and recovery pages.
 
 ## Running the Application
 
@@ -14,6 +14,7 @@ This is the frontend application built with React and GC Design System for the G
 1. Install dependencies locally:
 
    ```bash
+   cd frontend
    npm install
    ```
 
@@ -58,13 +59,13 @@ See package.json scripts for additional commands.
 To execute a specific unit test file, specify your file path:
 
 ```bash
-npx vitest src/features/ProfileName/__tests__/ProfileUpdateName.test.jsx
+npx vitest run src/features/DoubleSignIn/components/__tests__/LinkPrompt.test.jsx
 ```
 
 To update snapshots for a specific test:
 
 ```bash
-npx vitest src/features/ProfileName/__tests__/ProfileUpdateName.test.jsx -u
+npx vitest run src/__tests__/components/Layout/SessionTimeoutModal.snapshot.test.jsx -u
 ```
 
 vitest docs:

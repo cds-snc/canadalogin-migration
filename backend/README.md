@@ -1,6 +1,6 @@
-# Backend Application
+# CanadaLogin - Migration Backend Application
 
-This is the FastAPI application for the GC Sign in back-end API.
+This is the FastAPI back-end API for the CanadaLogin migration application. It manages authentication and sessions, links existing sign-in methods to CanadaLogin accounts through IBM Verify, and returns users to participating Government of Canada services.
 
 ## Running with Docker
 
