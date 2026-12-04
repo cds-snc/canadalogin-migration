@@ -1,5 +1,49 @@
 # Changelog
 
+## [1.14.0](https://github.com/cds-snc/canadalogin-migration/compare/v1.13.1...v1.14.0) (2026-12-04)
+
+
+### Features
+
+* Disable prod deployment ([#462](https://github.com/cds-snc/canadalogin-migration/issues/462)) ([8b0e63d](https://github.com/cds-snc/canadalogin-migration/commit/8b0e63de1fd854b52726fa9a1ecba90be54eb213))
+
+
+### Bug Fixes
+
+* align migration devcontainer with Bookworm image ([#469](https://github.com/cds-snc/canadalogin-migration/issues/469)) ([6cc79f7](https://github.com/cds-snc/canadalogin-migration/commit/6cc79f7e4f6b05902ec52069602e1d417a429fdf))
+* **auth:** separate application session IDs from OIDC sid ([#461](https://github.com/cds-snc/canadalogin-migration/issues/461)) ([807baf6](https://github.com/cds-snc/canadalogin-migration/commit/807baf6101e9c9b9f3709c6e9f7764e76b3d35a6))
+* skip existing ECR image tags during build ([#453](https://github.com/cds-snc/canadalogin-migration/issues/453)) ([68da7f3](https://github.com/cds-snc/canadalogin-migration/commit/68da7f3ca2265211721fdde71f3f5f372f652982))
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 in /frontend ([#467](https://github.com/cds-snc/canadalogin-migration/issues/467)) ([824d66e](https://github.com/cds-snc/canadalogin-migration/commit/824d66e06c524197327d3dda00ef669c09f647dd))
+* **deps:** lock file maintenance ([#446](https://github.com/cds-snc/canadalogin-migration/issues/446)) ([f05fa40](https://github.com/cds-snc/canadalogin-migration/commit/f05fa4068345bc7c4880fc876ab24fa5a0f4e9ac))
+* **deps:** lock file maintenance ([#452](https://github.com/cds-snc/canadalogin-migration/issues/452)) ([dc7d8c4](https://github.com/cds-snc/canadalogin-migration/commit/dc7d8c4b9b6a79b3b1fbac11f177c5a1dd1c0482))
+* **deps:** lock file maintenance ([#466](https://github.com/cds-snc/canadalogin-migration/issues/466)) ([0ee69e3](https://github.com/cds-snc/canadalogin-migration/commit/0ee69e38a1eb8f7767f516abdf156a6bce5fe69c))
+* **deps:** update all minor dependencies ([#444](https://github.com/cds-snc/canadalogin-migration/issues/444)) ([0f7b9d8](https://github.com/cds-snc/canadalogin-migration/commit/0f7b9d894e53368ce4e2693f191777af4d940a3d))
+* **deps:** update all minor dependencies ([#451](https://github.com/cds-snc/canadalogin-migration/issues/451)) ([7f4a0bc](https://github.com/cds-snc/canadalogin-migration/commit/7f4a0bc81625827c622c19b634bfc95602da55df))
+* **deps:** update all minor dependencies ([#464](https://github.com/cds-snc/canadalogin-migration/issues/464)) ([b314a90](https://github.com/cds-snc/canadalogin-migration/commit/b314a904eebf76305106ac63d3c00b9c04905d62))
+* **deps:** update all non-major github action dependencies ([#445](https://github.com/cds-snc/canadalogin-migration/issues/445)) ([71e29d2](https://github.com/cds-snc/canadalogin-migration/commit/71e29d22bead5afbef75fc5679117fed30557e2a))
+* **deps:** update all non-major github action dependencies ([#449](https://github.com/cds-snc/canadalogin-migration/issues/449)) ([b0f9ec1](https://github.com/cds-snc/canadalogin-migration/commit/b0f9ec1394a1f9375df73fbfffbc4f6fa507bc45))
+* **deps:** update all patch dependencies ([#443](https://github.com/cds-snc/canadalogin-migration/issues/443)) ([9e8da8f](https://github.com/cds-snc/canadalogin-migration/commit/9e8da8f4a2c11f2f08dc2812cc0f48f5cb8d2ead))
+* **deps:** update all patch dependencies ([#450](https://github.com/cds-snc/canadalogin-migration/issues/450)) ([950d4a9](https://github.com/cds-snc/canadalogin-migration/commit/950d4a92bef7a0de6ac495befb59f3e7fc0fd609))
+* **deps:** update all patch dependencies ([#463](https://github.com/cds-snc/canadalogin-migration/issues/463)) ([8aee0cd](https://github.com/cds-snc/canadalogin-migration/commit/8aee0cd2559ca71f3f9d124a7507850a61a3b018))
+* **deps:** update dependency prettier to v3.10.1 ([#465](https://github.com/cds-snc/canadalogin-migration/issues/465)) ([f89ba6c](https://github.com/cds-snc/canadalogin-migration/commit/f89ba6c74fa8840b8ce1d964581a9020e126002b))
+
+
+### Continuous Integration
+
+* move dev/test to central pipeline ([#456](https://github.com/cds-snc/canadalogin-migration/issues/456)) ([b3ad917](https://github.com/cds-snc/canadalogin-migration/commit/b3ad91739ff82c5dfafdd3e0f767425178a4e4e3))
+* move prod to central pipeline ([#458](https://github.com/cds-snc/canadalogin-migration/issues/458)) ([7b8a568](https://github.com/cds-snc/canadalogin-migration/commit/7b8a5681eee658a971f48b85f857d3d249a905fd))
+* move staging to central pipeline ([#457](https://github.com/cds-snc/canadalogin-migration/issues/457)) ([0f5a131](https://github.com/cds-snc/canadalogin-migration/commit/0f5a131df936a299b5f92325f776a2fd58eb5aed))
+* rename release pipeline workflow ([#460](https://github.com/cds-snc/canadalogin-migration/issues/460)) ([804eeae](https://github.com/cds-snc/canadalogin-migration/commit/804eeae02a3c8df786640924d3f53a5f01f8a0da))
+
+
+### Documentation
+
+* update migration app branding to CanadaLogin ([#468](https://github.com/cds-snc/canadalogin-migration/issues/468)) ([63139bb](https://github.com/cds-snc/canadalogin-migration/commit/63139bbbd608c658b901f7b4890c6f9b2ce45163))
+
 ## [1.13.1](https://github.com/cds-snc/canadalogin-migration/compare/v1.13.0...v1.13.1) (2026-10-22)
 
 
