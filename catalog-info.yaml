@@ -2,9 +2,10 @@ apiVersion: backstage.io/v1alpha1
 kind: System
 metadata:
   name: gc-signin-solution
-  title: GC Sign in Solution
+  title: CanadaLogin Migration Solution
   description: >-
-    GC Sign in is a user-friendly sign in experience that only requires people to prove their identity once to access Government of Canada digital services
+    Allows users to link their existing sign-in method for a participating
+    Government of Canada service to their CanadaLogin account.
 spec:
   owner: group:cds-snc/digital-credentials-gc-sign-in
 ---
@@ -12,10 +13,10 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: gc-signin-frontend
-  title: GC Sign in React Application
+  title: CanadaLogin Migration React Application
   description: >-
-    Consists of the custom CDS components and services to support GC Sign in and
-    their integration with the IBM Verify CIAM SaaS.
+    React and GC Design System frontend that guides users through the
+    CanadaLogin account-linking flow and return to participating services.
   tags:
     - frontend
     - react
@@ -32,8 +33,10 @@ apiVersion: backstage.io/v1alpha1
 kind: API
 metadata:
   name: gc-signin-backend
-  title: GC Sign in Backend API
-  description: API Service for supporting the GC Sign-in Custom Frontend
+  title: CanadaLogin Migration Backend API
+  description: >-
+    FastAPI service that supports CanadaLogin migration authentication,
+    sessions and account linking through IBM Verify CIAM SaaS.
 spec:
   type: openapi
   lifecycle: experimental

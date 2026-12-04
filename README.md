@@ -1,6 +1,6 @@
-# GC Sign in - Migration web application
+# CanadaLogin - Migration web application
 
-A modern and accessible web application that allows users to link legacy pai to their GC Sign in account.  Built with a React front-end using the [GC Design System](https://github.com/cds-snc/gcds-components), and a supporting FastAPI back-end API that integrates with the IBM Verify SaaS (IdP) to handle login, logout and profile updates. Nice!
+A modern and accessible web application that allows users to link their existing sign-in method for a participating Government of Canada service to their CanadaLogin account. Built with a React front-end using the [GC Design System](https://github.com/cds-snc/gcds-components), and a supporting FastAPI back-end API that integrates with IBM Verify SaaS (IdP) to handle authentication, account linking and the return to the participating service.
 
 ## Architecture
 This solution follows a BFF (backend for frontend) architectural pattern:
@@ -13,7 +13,7 @@ This solution follows a BFF (backend for frontend) architectural pattern:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/cds-snc/gc-sign-in-migration.git
+git clone https://github.com/cds-snc/canadalogin-migration.git
 ```
 
 ### Running the Application Locally
@@ -48,10 +48,12 @@ It is important to keep this up to date.
 - [CSRF protection and code walkthrough](docs/developer_guides/csrf_protection.md)
 - [IBM Verify Documentation](https://docs.verify.ibm.com/verify/reference/overview)
 
-### Other GC Sign in Repos
-- [GC Sign in Terraform Repo (AWS Deployment)](https://github.com/cds-snc/gc-signin-terraform)
+### Other CanadaLogin Repos
+- [CanadaLogin Terraform Repo (AWS Deployment)](https://github.com/cds-snc/gc-signin-terraform)
 - [IBM Tenant Configuration Repo](https://github.com/cds-snc/gc-signin-ibm-configuration)
-- [GC Sign in Static website](https://github.com/cds-snc/gc-signin-static-website)
+- [CanadaLogin Static website](https://github.com/cds-snc/canadalogin-static-website)
+
+Some repository names and operational identifiers still use `gc-signin`; retain these names when following setup and deployment instructions.
 
 ### AWS Deployment
-See [AWS Architecture](docs/architecture/gc-signin-pilot-architecture.png) for infrastructure details and visit the [gc-signin-terraform repo](https://github.com/cds-snc/gc-signin-terraform).
+See the [CanadaLogin Terraform repo](https://github.com/cds-snc/gc-signin-terraform) for infrastructure and deployment details.
